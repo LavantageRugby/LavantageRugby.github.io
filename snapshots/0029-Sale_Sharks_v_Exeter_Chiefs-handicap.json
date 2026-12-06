@@ -1,0 +1,31 @@
+{
+  "fuente": "Pinnacle.com (captura de pantalla del usuario)",
+  "url": "pinnacle.com/es/rugby-union/gallagher-premiership/sale-sharks-vs-exeter-chiefs",
+  "partido": "Sale Sharks v Exeter Chiefs",
+  "liga": "Gallagher Premiership",
+  "saque": "2026-12-06T16:00:00+01:00",
+  "capturado_ts": "2026-12-06T13:08:14+01:00",
+  "casa": "Pinnacle",
+  "screenshot_sha256": "ef632949dc30de9a8d47a9994dac81473a9949f897680ad9107f8457866bcd28",
+  "linea_de_dinero": {
+    "Sale Sharks": 1.204,
+    "Exeter Chiefs": 4.31
+  },
+  "handicap": [
+    {
+      "linea": 10.0,
+      "Sale Sharks": 1.751,
+      "Exeter Chiefs": 2.09
+    },
+    {
+      "linea": 10.5,
+      "Sale Sharks": 1.833,
+      "Exeter Chiefs": 1.99
+    },
+    {
+      "linea": 11.0,
+      "Sale Sharks": 1.884,
+      "Exeter Chiefs": 1.934
+    }
+  ]
+}
