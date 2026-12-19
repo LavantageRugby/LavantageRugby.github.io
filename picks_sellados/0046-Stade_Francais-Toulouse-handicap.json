@@ -28,9 +28,9 @@
   "neto": 0.909,
   "cierre_pinnacle": null,
   "cierre_contrario": null,
-  "justo_cierre": null,
+  "justo_cierre": 2.035,
   "cuota_liquidacion": null,
-  "nota": "SF gana 32-28; +5 cubre. Cierre Pinnacle en linea vecina +5,5 (SF @1,884 / Toulouse @1,934, justa 1,974); no hay cierre exacto en +5. Fuente: usuario + ESPN.",
-  "clv_ev": null,
-  "clv_metodo": null
+  "nota": "SF gana 32-28; +5 cubre. Justa DERIVADA/estimada del +5=2,035 (desde cierre vecino +5,5 justa 1,974, 3% al empate por 5 exacto). Fuente: usuario+ESPN.",
+  "clv_ev": -0.0619,
+  "clv_metodo": "derivado"
 }

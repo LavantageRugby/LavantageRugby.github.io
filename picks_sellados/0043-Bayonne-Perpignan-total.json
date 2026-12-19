@@ -28,9 +28,9 @@
   "neto": 1.74,
   "cierre_pinnacle": null,
   "cierre_contrario": null,
-  "justo_cierre": null,
+  "justo_cierre": 1.875,
   "cuota_liquidacion": null,
-  "nota": "Perpignan hizo 27 (>17,5). Cierre Pinnacle 16:26: total 49,5 y Bayonne -13 -> Perpignan ~18,25 esp. Total por equipo: Pinnacle no da mercado, sin CLV. Fuente: ESPN.",
-  "clv_ev": null,
-  "clv_metodo": null
+  "nota": "Perpignan hizo 27 (>17,5). Total por equipo (Pinnacle no da mercado). Justa DERIVADA/estimada del Mas 17,5=1,875 (normal media 18,25=(49,5-13)/2, sigma 9). Fuente: ESPN.",
+  "clv_ev": -0.0027,
+  "clv_metodo": "derivado"
 }

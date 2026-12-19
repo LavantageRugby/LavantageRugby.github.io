@@ -28,9 +28,9 @@
   "neto": 0.75,
   "cierre_pinnacle": null,
   "cierre_contrario": null,
-  "justo_cierre": null,
+  "justo_cierre": 1.701,
   "cuota_liquidacion": null,
-  "nota": "Lyon hizo 28 (>24,5). Cierre Pinnacle 14:25: total 47,5 y Lyon -5,5 -> Lyon ~26,5 esp. Total por equipo sin mercado Pinnacle, sin CLV. Fuente: ESPN.",
-  "clv_ev": null,
-  "clv_metodo": null
+  "nota": "Lyon hizo 28 (>24,5). Total por equipo. Justa DERIVADA/estimada del Mas 24,5=1,701 (normal media 26,5=(47,5+5,5)/2, sigma 9). Fuente: ESPN.",
+  "clv_ev": 0.0288,
+  "clv_metodo": "derivado"
 }

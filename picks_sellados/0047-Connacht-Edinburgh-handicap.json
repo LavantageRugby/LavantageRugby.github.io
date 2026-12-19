@@ -28,9 +28,9 @@
   "neto": 0.869,
   "cierre_pinnacle": null,
   "cierre_contrario": null,
-  "justo_cierre": null,
+  "justo_cierre": 1.957,
   "cuota_liquidacion": null,
-  "nota": "Connacht 31-28 (Edinburgh pierde por 3); +7,5 cubre. Cierre Pinnacle en linea vecina +7 (Edinburgh @1,934 / Connacht @1,884, justa 2,027); cerro medio punto por debajo de nuestra linea, a favor. Fuente: ESPN.",
-  "clv_ev": null,
-  "clv_metodo": null
+  "nota": "Connacht 31-28; +7,5 cubre. Justa DERIVADA/estimada del +7,5=1,957 (desde cierre vecino +7 justa 2,027, 3,5% al margen de 7 exacto). Fuente: ESPN.",
+  "clv_ev": -0.045,
+  "clv_metodo": "derivado"
 }
