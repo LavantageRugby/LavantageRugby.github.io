@@ -112,11 +112,14 @@ const esDescanso=r=>String(r.estrategia||'').toUpperCase().startsWith('DESC');
 const tipoLabel=r=>esDescanso(r)?'DESCANSO':'PREPARTIDO';
 const fdate=ts=>{try{return new Date(ts).toLocaleString('es-ES',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});}catch(e){return ts||'';}};
 const fday=ts=>{try{return new Date(ts).toLocaleDateString('es-ES',{day:'2-digit',month:'2-digit',year:'numeric'});}catch(e){return (ts||'').slice(0,10);}};
+// Picks anulados por ERROR (p.ej. línea equivocada): se ocultan de la VISTA, pero siguen
+// intactos en registro_publico.jsonl y los valida verificar.py (auditoría real = el fichero).
+const esAnulErr=r=>r.estado==='REVELADO'&&r.revelado&&r.revelado.resultado==='nula'&&/ANULAD[OA] POR ERROR/i.test(r.revelado.nota||'');
 
 let ROWS=[], VIEW='pre';
 
 fetch('registro_publico.jsonl',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(txt=>{
-  ROWS=txt.split('\n').filter(Boolean).map(l=>{try{return JSON.parse(l);}catch(e){return null;}}).filter(Boolean);
+  ROWS=txt.split('\n').filter(Boolean).map(l=>{try{return JSON.parse(l);}catch(e){return null;}}).filter(Boolean).filter(r=>!esAnulErr(r));
   const upd=ROWS.length?fdate(ROWS[ROWS.length-1].sellado_ts):null;
   document.getElementById('meta').innerHTML='<span class="dot"></span>'+
     (ROWS.length? `${ROWS.length} sellos · ${ROWS.filter(r=>r.estado==='REVELADO').length} revelados · actualizado ${upd}`
