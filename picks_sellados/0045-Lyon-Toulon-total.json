@@ -28,9 +28,9 @@
   "neto": 0.75,
   "cierre_pinnacle": null,
   "cierre_contrario": null,
-  "justo_cierre": 1.701,
+  "justo_cierre": null,
   "cuota_liquidacion": null,
-  "nota": "Lyon hizo 28 (>24,5). Total por equipo. Justa DERIVADA/estimada del Mas 24,5=1,701 (normal media 26,5=(47,5+5,5)/2, sigma 9). Fuente: ESPN.",
-  "clv_ev": 0.0288,
-  "clv_metodo": "derivado"
+  "nota": "Sen cierre limpo: OddsPapi non ten totais por equipo. CLV baleiro.",
+  "clv_ev": null,
+  "clv_metodo": null
 }

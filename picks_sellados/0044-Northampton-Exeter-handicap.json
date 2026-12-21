@@ -26,11 +26,11 @@
   "resultado": "acierto",
   "stake": 2,
   "neto": 1.818,
-  "cierre_pinnacle": 1.901,
-  "cierre_contrario": 1.917,
+  "cierre_pinnacle": 1.869,
+  "cierre_contrario": 1.943,
   "justo_cierre": null,
   "cuota_liquidacion": null,
-  "nota": "Empate 19-19; Exeter +15 cubre. Cierre exacto +15. Fuente: ESPN.",
-  "clv_ev": -0.0415,
+  "nota": "Cierre real Pinnacle na liña exacta (OddsPapi historical), sen marxe.",
+  "clv_ev": -0.027,
   "clv_metodo": "sin_margen"
 }

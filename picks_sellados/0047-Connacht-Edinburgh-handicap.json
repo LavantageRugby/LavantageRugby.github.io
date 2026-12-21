@@ -26,11 +26,11 @@
   "resultado": "acierto",
   "stake": 1,
   "neto": 0.869,
-  "cierre_pinnacle": null,
-  "cierre_contrario": null,
-  "justo_cierre": 1.957,
+  "cierre_pinnacle": 1.9,
+  "cierre_contrario": 1.917,
+  "justo_cierre": null,
   "cuota_liquidacion": null,
-  "nota": "Connacht 31-28; +7,5 cubre. Justa DERIVADA/estimada del +7,5=1,957 (desde cierre vecino +7 justa 2,027, 3,5% al margen de 7 exacto). Fuente: ESPN.",
-  "clv_ev": -0.045,
-  "clv_metodo": "derivado"
+  "nota": "Cierre real Pinnacle na liña exacta (OddsPapi historical), sen marxe.",
+  "clv_ev": -0.0613,
+  "clv_metodo": "sin_margen"
 }

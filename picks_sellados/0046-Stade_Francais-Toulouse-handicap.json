@@ -26,11 +26,11 @@
   "resultado": "acierto",
   "stake": 1,
   "neto": 0.909,
-  "cierre_pinnacle": null,
-  "cierre_contrario": null,
-  "justo_cierre": 2.035,
+  "cierre_pinnacle": 1.99,
+  "cierre_contrario": 1.833,
+  "justo_cierre": null,
   "cuota_liquidacion": null,
-  "nota": "SF gana 32-28; +5 cubre. Justa DERIVADA/estimada del +5=2,035 (desde cierre vecino +5,5 justa 1,974, 3% al empate por 5 exacto). Fuente: usuario+ESPN.",
-  "clv_ev": -0.0619,
-  "clv_metodo": "derivado"
+  "nota": "Cierre real Pinnacle na liña exacta (OddsPapi historical), sen marxe.",
+  "clv_ev": -0.0847,
+  "clv_metodo": "sin_margen"
 }

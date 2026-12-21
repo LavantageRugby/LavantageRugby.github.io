@@ -28,9 +28,9 @@
   "neto": 1.74,
   "cierre_pinnacle": null,
   "cierre_contrario": null,
-  "justo_cierre": 1.875,
+  "justo_cierre": null,
   "cuota_liquidacion": null,
-  "nota": "Perpignan hizo 27 (>17,5). Total por equipo (Pinnacle no da mercado). Justa DERIVADA/estimada del Mas 17,5=1,875 (normal media 18,25=(49,5-13)/2, sigma 9). Fuente: ESPN.",
-  "clv_ev": -0.0027,
-  "clv_metodo": "derivado"
+  "nota": "Sen cierre limpo: OddsPapi non ten totais por equipo. CLV baleiro.",
+  "clv_ev": null,
+  "clv_metodo": null
 }
